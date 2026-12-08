@@ -1,21 +1,17 @@
-# Personal Card
+# Personal card
 
-A minimal, unfinished HTML page in a repository named `personal-card`. The current page contains a short text line and a single heading; a personal-card layout has not been implemented.
+A personal card page I started and did not finish.
 
-## Current contents
+## Where it stands
 
-- `index.html` — a small HTML fragment containing the text “I live frontend to much” and the heading “new changing.”
-- `style.css` — present but empty; no styles are implemented.
+- `index.html` holds one line of text and a heading, and nothing else.
+- `style.css` exists but is empty.
+- `yes` is an old draft of a README I wrote by mistake. It can be deleted.
 
-## Technologies
+## How to run it
 
-- HTML
-- A CSS file is present, but currently contains no CSS.
+Open `index.html` in a browser. There is nothing to see yet.
 
-## Run locally
+## What is missing
 
-No build or installation steps are evident. Open `index.html` directly in a web browser to view the current page.
-
-## Status
-
-This repository is an incomplete starter rather than a finished personal card. The current files show no card components, styling, scripts, or additional implemented features.
+The card itself was never built: no photo, no layout, no styling.
